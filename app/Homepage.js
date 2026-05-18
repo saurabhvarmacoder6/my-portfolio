@@ -500,18 +500,18 @@ export default function Homepage() {
 
 
               {/* Buttons */}
-              <div className="flex gap-4">
+              <div className="flex lg:flex-row  flex-col gap-4">
 
                 <a
                   href="https://laptop-storepc.netlify.app" target="_blank" rel="noopener noreferrer"
-                  className="px-6 py-2.5 rounded-full bg-cyan-400 text-black font-semibold hover:scale-105 transition-all duration-300"
+                  className="px-6 text-center py-2.5 rounded-full bg-cyan-400 text-black font-semibold hover:scale-105 transition-all duration-300"
                 >
                   Live Demo
                 </a>
 
                 <a
                   href="https://github.com/saurabhvarmacoder6/laptop-e-com-store" target="_blank" rel="noopener noreferrer"
-                  className="px-6 py-2.5 rounded-full border border-white/10 hover:border-cyan-400/40 bg-white/5 transition-all duration-300"
+                  className="px-6 py-2.5 text-center rounded-full border border-white/10 hover:border-cyan-400/40 bg-white/5 transition-all duration-300"
                 >
                   Github
                 </a>
@@ -577,18 +577,18 @@ export default function Homepage() {
 
 
 
-              <div className="flex gap-4">
+              <div className="flex lg:flex-row flex-col gap-4">
 
                 <a
                   href="https://mycart-store.netlify.app/" target="_blank" rel="noopener noreferrer"
-                  className="px-6 py-2.5 rounded-full bg-cyan-400 text-black font-semibold hover:scale-105 transition-all duration-300"
+                  className="px-6 text-center py-2.5 rounded-full bg-cyan-400 text-black font-semibold hover:scale-105 transition-all duration-300"
                 >
                   Live Demo
                 </a>
 
                 <a
                   href="https://github.com/saurabhvarmacoder6/e-commerce-website" target="_blank" rel="noopener noreferrer"
-                  className="px-6 py-2.5 rounded-full border border-white/10 hover:border-cyan-400/40 bg-white/5 transition-all duration-300"
+                  className="px-6 text-center py-2.5 rounded-full border border-white/10 hover:border-cyan-400/40 bg-white/5 transition-all duration-300"
                 >
                   Github
                 </a>
@@ -644,18 +644,18 @@ export default function Homepage() {
 
               </div>
 
-              <div className="flex gap-4">
+              <div className="flex lg:flex-row flex-col gap-4">
 
                 <a
                   href="https://saurabh-weather.netlify.app" target="_blank" rel="noopener noreferrer"
-                  className="px-6 py-2.5 rounded-full bg-cyan-400 text-black font-semibold hover:scale-105 transition-all duration-300"
+                  className="px-6 text-center py-2.5 rounded-full bg-cyan-400 text-black font-semibold hover:scale-105 transition-all duration-300"
                 >
                   Live Demo
                 </a>
 
                 <a
                   href="https://github.com/saurabhvarmacoder6/weather-app-vanilla-js" target="_blank" rel="noopener noreferrer"
-                  className="px-6 py-2.5 rounded-full border border-white/10 hover:border-cyan-400/40 bg-white/5 transition-all duration-300"
+                  className="px-6 text-center py-2.5 rounded-full border border-white/10 hover:border-cyan-400/40 bg-white/5 transition-all duration-300"
                 >
                   Github
                 </a>
