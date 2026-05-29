@@ -472,7 +472,7 @@ export default function Homepage() {
                 Laptop Store Website
               </h1>
 
-              <p className="text-slate-400 leading-7 mb-6">
+              <p className="text-slate-400 leading-7 mb-6 h-27">
                 A modern responsive E-commerce website built using
                 React, Tailwind CSS and Redux Toolkit with cart,
                 compare and product filtering features.
@@ -551,7 +551,7 @@ export default function Homepage() {
                 E-commerce Website
               </h1>
 
-              <p className="text-slate-400 leading-7 mb-6">
+              <p className="text-slate-400 leading-7 mb-6 h-27">
                 Modern E-commerce website built using HTML, CSS and JavaScript.
                 Includes responsive UI, add to cart functionality and localStorage cart system.
 
@@ -599,9 +599,82 @@ export default function Homepage() {
 
           </div>
 
-          {/* third project */}
 
           {/* Third Project */}
+
+          <div className="flex flex-col justify-between items-center p-4 group bg-white/5 border border-white/10 rounded-3xl overflow-hidden backdrop-blur-xl hover:border-cyan-400/40 transition-all duration-500 hover:-translate-y-2">
+
+            <div className="relative overflow-hidden">
+
+              <div className="p-4 rounded-lg h-50 bg-slate-900">
+                <img
+                  src="upi-app.png"
+                  alt="project-3"
+                  className="w-full h-full object-fit rounded-lg"
+                />
+              </div>
+
+              <div className="absolute inset-0 bg-cyan-400/0 group-hover:bg-cyan-400/10 transition-all duration-500"></div>
+
+            </div>
+
+
+
+            <div className="p-7">
+
+              <h1 className="text-3xl font-bold mb-4">
+                UPI Payment App
+              </h1>
+
+              <p className="text-slate-400 leading-7 mb-6 h-27">
+                Built a full-stack UPI-inspired payment application using Next.js,
+                React, MongoDB, Tailwind CSS, and REST APIs.
+
+              </p>
+
+
+
+              <div className="flex flex-wrap gap-3 mb-6">
+
+                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                  Next.js
+                </span>
+
+                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                  Tailwind
+                </span>
+
+                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                  MoongoDB
+                </span>
+
+              </div>
+
+
+
+              <div className="flex lg:flex-row flex-col gap-4">
+
+                <a
+                  href="https://upi-app-eosin.vercel.app/upi" target="_blank" rel="noopener noreferrer"
+                  className="px-6 text-center py-2.5 rounded-full bg-cyan-400 text-black font-semibold hover:scale-105 transition-all duration-300"
+                >
+                  Live Demo
+                </a>
+
+                <a
+                  href="https://github.com/saurabhvarmacoder6/Upi-App" target="_blank" rel="noopener noreferrer"
+                  className="px-6 text-center py-2.5 rounded-full border border-white/10 hover:border-cyan-400/40 bg-white/5 transition-all duration-300"
+                >
+                  Github
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          {/* Fourth Project */}
           <div className="flex flex-col justify-between items-center p-4 group bg-white/5 border border-white/10 rounded-3xl overflow-hidden backdrop-blur-xl hover:border-cyan-400/40 transition-all duration-500 hover:-translate-y-2">
 
             <div className="relative overflow-hidden">
@@ -609,7 +682,7 @@ export default function Homepage() {
               <div className="p-4 rounded-lg h-50 bg-slate-900">
                 <img
                   src="weather-app.png"
-                  alt="project-3"
+                  alt="project-4"
                   className="w-full h-full object-fit rounded-lg"
                 />
               </div>
@@ -624,7 +697,7 @@ export default function Homepage() {
                 Weather App
               </h1>
 
-              <p className="text-slate-400 leading-7 mb-6">
+              <p className="text-slate-400 leading-7 mb-6 h-27">
                 Real-time weather application using API integration. search any city to get live weather updates with clean and responsive UI.
               </p>
 
@@ -825,7 +898,7 @@ export default function Homepage() {
                     </a>
 
                     <p className="text-slate-400">
-                   gmail.com
+                      gmail.com
                     </p>
                   </div>
 
@@ -845,7 +918,7 @@ export default function Homepage() {
 
                     <p className="text-slate-400">
                       gitub.com
-                      </p>
+                    </p>
                   </div>
 
                 </div>
