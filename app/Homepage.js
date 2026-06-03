@@ -471,30 +471,32 @@ export default function Homepage() {
               <h1 className="text-3xl font-bold mb-4">
                 Laptop Store Website
               </h1>
+              <div className="flex flex-col gap-8">
 
-              <p className="text-slate-400 leading-7 mb-6 h-27">
-                A modern responsive E-commerce website built using
-                React, Tailwind CSS and Redux Toolkit with cart,
-                compare and product filtering features.
-              </p>
+                <p className="text-slate-400 leading-7">
+                  A modern responsive E-commerce website built using
+                  React, Tailwind CSS and Redux Toolkit with cart,
+                  compare and product filtering features.
+                </p>
 
 
 
-              {/* Tech Stack */}
-              <div className="flex flex-wrap gap-3 mb-6">
+                {/* Tech Stack */}
+                <div className="flex flex-wrap gap-3 mb-6">
 
-                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
-                  React
-                </span>
+                  <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                    React
+                  </span>
 
-                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
-                  Tailwind
-                </span>
+                  <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                    Tailwind
+                  </span>
 
-                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
-                  Redux
-                </span>
+                  <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                    Redux
+                  </span>
 
+                </div>
               </div>
 
 
@@ -550,29 +552,30 @@ export default function Homepage() {
               <h1 className="text-3xl font-bold mb-4">
                 E-commerce Website
               </h1>
+              <div className="flex flex-col gap-8">
+                <p className="text-slate-400 leading-7">
+                  Modern E-commerce website built using HTML, CSS and JavaScript.
+                  Includes responsive UI, add to cart functionality and localStorage cart system.
 
-              <p className="text-slate-400 leading-7 mb-6 h-27">
-                Modern E-commerce website built using HTML, CSS and JavaScript.
-                Includes responsive UI, add to cart functionality and localStorage cart system.
-
-              </p>
+                </p>
 
 
 
-              <div className="flex flex-wrap gap-3 mb-6">
+                <div className="flex flex-wrap gap-3 mb-6">
 
-                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
-                  Html
-                </span>
+                  <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                    Html
+                  </span>
 
-                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
-                  Vanilla Css
-                </span>
+                  <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                    Vanilla Css
+                  </span>
 
-                <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
-                  JavaScript
-                </span>
+                  <span className="px-4 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-300 text-sm">
+                    JavaScript
+                  </span>
 
+                </div>
               </div>
 
 
@@ -625,8 +628,8 @@ export default function Homepage() {
               <h1 className="text-3xl font-bold mb-4">
                 UPI Payment App
               </h1>
-
-              <p className="text-slate-400 leading-7 mb-6 h-27">
+              <div className="flex flex-col gap-8">
+              <p className="text-slate-400 leading-7">
                 Built a full-stack UPI-inspired payment application using Next.js,
                 React, MongoDB, Tailwind CSS, and REST APIs.
 
@@ -649,7 +652,7 @@ export default function Homepage() {
                 </span>
 
               </div>
-
+              </div>
 
 
               <div className="flex lg:flex-row flex-col gap-4">
@@ -696,8 +699,8 @@ export default function Homepage() {
               <h1 className="text-3xl font-bold mb-4">
                 Weather App
               </h1>
-
-              <p className="text-slate-400 leading-7 mb-6 h-27">
+              <div className="flex flex-col gap-8">
+              <p className="text-slate-400 leading-7">
                 Real-time weather application using API integration. search any city to get live weather updates with clean and responsive UI.
               </p>
 
@@ -715,6 +718,7 @@ export default function Homepage() {
                   JavaScript
                 </span>
 
+              </div>
               </div>
 
               <div className="flex lg:flex-row flex-col gap-4">
